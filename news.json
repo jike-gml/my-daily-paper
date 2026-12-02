@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:50:51.435381Z",
+  "generated_at": "2026-12-02T16:45:29.148711Z",
   "category": "technology",
   "sources": [
     {
@@ -12,6 +12,42 @@
     }
   ],
   "items": [
+    {
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "published_at": "2026-12-02T01:19:00Z",
+      "source": "NVIDIA Newsroom",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "summary": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "published_at": "2026-12-01T23:13:57Z",
+      "source": "NVIDIA Newsroom",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "published_at": "2026-12-01T22:23:50Z",
+      "source": "NVIDIA Newsroom",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "published_at": "2026-12-01T22:12:59Z",
+      "source": "NVIDIA Newsroom",
+      "category": "technology",
+      "language": "en"
+    },
     {
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
       "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
@@ -152,42 +188,6 @@
       "summary": "News Summary: NVIDIA-verified agent skills teach agents how to use specialized tools like NVIDIA CUDA-X libraries, helping them perform tasks with 60% more accuracy. NVIDIA Vera RTX PRO Server is a new computing platform that accelerates agents’ access to enterprise knowledge and delivers up to 200x faster performance than x86 CPU-only servers for CUDA-X-accelerated tools, with systems offered by Cisco, Dell Technolo",
       "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
       "published_at": "2026-12-01T10:00:00Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
-      "summary": "News Summary: Crusoe, Highrise AI, Nebius and SDS AI are deploying AI factories in Israel with more than 200,000 NVIDIA GPUs, coming online in phases through 2030. Powered by NVIDIA Blackwell and Rubin GPUs, NVIDIA Grace and Vera CPUs, NVIDIA Spectrum-X Ethernet and NVIDIA Quantum-X800 InfiniBand networking, and NVIDIA software, the AI factories will support large-scale training and inference. The new infrastructure ",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
-      "published_at": "2026-11-30T17:00:00Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
-      "summary": "NVIDIA (NASDAQ: NVDA) today announced an expansion of its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide. These new programs will enhance NVIDIA’s end-to-end compliance programs, training and operations, enabling deep integration with the customer, partner and sales, operations and finance teams’ functions globally. “Prot",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-      "published_at": "2026-11-30T14:00:00Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "Come for the Games, Stay for the Community With GeForce NOW",
-      "summary": "Good games bring people together. This GFN Thursday, GeForce NOW is celebrating the members, creators and community moderators who turn every session into something worth sharing. From friendships formed in online lobbies to new worlds explored on everyday devices, GeForce NOW Ambassadors share their reasons to love cloud gaming. Those ready to find their own […]",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-      "published_at": "2026-11-26T14:00:22Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-      "summary": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving into a new game. […]",
-      "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-      "published_at": "2026-11-23T17:00:08Z",
       "source": "NVIDIA Newsroom",
       "category": "technology",
       "language": "en"
