@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:59:21.078379Z",
+  "generated_at": "2026-12-03T20:58:37.347086Z",
   "category": "technology",
   "sources": [
     {
@@ -12,6 +12,24 @@
     }
   ],
   "items": [
+    {
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "published_at": "2026-12-03T17:43:50Z",
+      "source": "NVIDIA Newsroom",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […]",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "published_at": "2026-12-03T16:00:33Z",
+      "source": "NVIDIA Newsroom",
+      "category": "technology",
+      "language": "en"
+    },
     {
       "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
       "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
@@ -169,24 +187,6 @@
       "title": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
       "summary": "News Summary: NVIDIA and energy leaders advance grid flexibility with the NVIDIA DSX AI Factory Platform, helping AI factories adjust power demand to grid conditions, while new NVIDIA software simulates the extreme conditions needed to accelerate fusion energy research to advance the discovery of new energy sources. NVIDIA AI Aerial for 5G and 6G extends the reach of physical AI, enabling Highway 9 Networks’ connecte",
       "url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
-      "published_at": "2026-12-01T10:00:00Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
-      "summary": "News Summary: NVIDIA Nemotron 4 Super delivers the highest efficiency in its class to generate tokens 5x faster with frontier accuracy for agentic tasks, including coding and enterprise knowledge work — built with data, expertise and domain intelligence from the global NVIDIA Nemotron Coalition, including new cybersecurity partners. NVIDIA Nemotron 3.5 Decision, a new open, post-trainable decision model, makes fast, ",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-      "published_at": "2026-12-01T10:00:00Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
-      "summary": "GTC Washington, D.C. —NVIDIA today announced NVIDIA Space Computing , a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers. The platform helps expand computing capacity to orbit and turn satellite data into insights about Earth that support disaster response, climate monitoring and geospatial research. “Space is the next frontier for accelerated computin",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
       "published_at": "2026-12-01T10:00:00Z",
       "source": "NVIDIA Newsroom",
       "category": "technology",
