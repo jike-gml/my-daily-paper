@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T16:45:29.148711Z",
+  "generated_at": "2026-12-03T01:59:21.078379Z",
   "category": "technology",
   "sources": [
     {
@@ -12,6 +12,24 @@
     }
   ],
   "items": [
+    {
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "published_at": "2026-12-02T21:58:18Z",
+      "source": "NVIDIA Newsroom",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+      "summary": "Safety and capability aren’t a trade-off. NVIDIA founder and CEO Jensen Huang made that case Wednesday at GTC Washington, D.C., joining “Advancing Safety and Security in the Age of Agents,” a panel discussion featuring leaders from NVIDIA, Hugging Face, CrowdStrike, Palantir and the U.S. Department of War. Huang walked onstage to cheers. “It’s so nice […]",
+      "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+      "published_at": "2026-12-02T19:50:00Z",
+      "source": "NVIDIA Newsroom",
+      "category": "technology",
+      "language": "en"
+    },
     {
       "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
       "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
@@ -169,24 +187,6 @@
       "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
       "summary": "GTC Washington, D.C. —NVIDIA today announced NVIDIA Space Computing , a full-stack accelerated computing platform featuring NVIDIA Kyber Galaxy AI infrastructure for orbital data centers. The platform helps expand computing capacity to orbit and turn satellite data into insights about Earth that support disaster response, climate monitoring and geospatial research. “Space is the next frontier for accelerated computin",
       "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-      "published_at": "2026-12-01T10:00:00Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
-      "summary": "News Summary: NVIDIA and supply chain partners including Amkor, Corning Incorporated, Lumentum, Micron, Texas Instruments, TSMC and Wistron are opening new factories and contributing to over 300,000 American manufacturing jobs to build computing infrastructure. Houston City College, Miami Dade College, Miles College and the North Carolina Agricultural and Technical State University plan to pilot NVIDIA coursework for",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers",
-      "published_at": "2026-12-01T10:00:00Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "NVIDIA and US Technology Leaders Make Agents Faster and Safer",
-      "summary": "News Summary: NVIDIA-verified agent skills teach agents how to use specialized tools like NVIDIA CUDA-X libraries, helping them perform tasks with 60% more accuracy. NVIDIA Vera RTX PRO Server is a new computing platform that accelerates agents’ access to enterprise knowledge and delivers up to 200x faster performance than x86 CPU-only servers for CUDA-X-accelerated tools, with systems offered by Cisco, Dell Technolo",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
       "published_at": "2026-12-01T10:00:00Z",
       "source": "NVIDIA Newsroom",
       "category": "technology",
