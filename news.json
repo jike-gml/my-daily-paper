@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:58:37.347086Z",
+  "generated_at": "2026-12-04T04:06:30.159823Z",
   "category": "technology",
   "sources": [
     {
@@ -12,6 +12,24 @@
     }
   ],
   "items": [
+    {
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "published_at": "2026-12-03T23:53:06Z",
+      "source": "NVIDIA Newsroom",
+      "category": "technology",
+      "language": "en"
+    },
+    {
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "published_at": "2026-12-03T23:41:53Z",
+      "source": "NVIDIA Newsroom",
+      "category": "technology",
+      "language": "en"
+    },
     {
       "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]",
@@ -170,24 +188,6 @@
       "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
       "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
       "published_at": "2026-12-01T10:00:02Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
-      "summary": "News Summary: Joint engineering spans inference software, and rack-scale systems. Initial deployment pairs NVIDIA GB300 NVL72 racks for prompt processing with Cerebras CS-3 systems for ultrafast token generation. NVIDIA Dynamo coordinates both stages. The 2027 roadmap includes NVIDIA Vera Rubin NVL72 and Cerebras CS-4 and CS-5 systems. The companies are also exploring NVIDIA NVLink Fusion and the open NVIDIA MGX rack",
-      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
-      "published_at": "2026-12-01T10:00:00Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
-      "summary": "News Summary: NVIDIA and energy leaders advance grid flexibility with the NVIDIA DSX AI Factory Platform, helping AI factories adjust power demand to grid conditions, while new NVIDIA software simulates the extreme conditions needed to accelerate fusion energy research to advance the discovery of new energy sources. NVIDIA AI Aerial for 5G and 6G extends the reach of physical AI, enabling Highway 9 Networks’ connecte",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research",
-      "published_at": "2026-12-01T10:00:00Z",
       "source": "NVIDIA Newsroom",
       "category": "technology",
       "language": "en"
