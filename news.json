@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:54:21.622716Z",
+  "generated_at": "2026-12-16T09:29:06.183710Z",
   "category": "technology",
   "sources": [
     {
@@ -12,6 +12,15 @@
     }
   ],
   "items": [
+    {
+      "title": "Gemini Live: これまでで最大のアップデート",
+      "summary": "gemini live hero",
+      "url": "https://blog.google/intl/ja-jp/company-news/technology/gemini-live-task/",
+      "published_at": "2026-12-15T08:27:00Z",
+      "source": "Google Japan Blog",
+      "category": "technology",
+      "language": "ja"
+    },
     {
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
@@ -179,15 +188,6 @@
       "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
       "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
       "published_at": "2026-12-01T22:12:59Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "published_at": "2026-12-01T18:00:22Z",
       "source": "NVIDIA Newsroom",
       "category": "technology",
       "language": "en"
