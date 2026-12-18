@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:36:49.436838Z",
+  "generated_at": "2026-12-18T00:28:22.847619Z",
   "category": "technology",
   "sources": [
     {
@@ -12,6 +12,15 @@
     }
   ],
   "items": [
+    {
+      "title": "Gemini Live 1 と Gemini Live Duplex 1 で、自然な会話の最先端を切り拓く",
+      "summary": "Gemini Live 1 と Gemini Live Duplex 1 で、自然な会話の最先端を切り拓く",
+      "url": "https://blog.google/intl/ja-jp/company-news/technology/gemini-live-duplex-1/",
+      "published_at": "2026-12-16T20:00:00Z",
+      "source": "Google Japan Blog",
+      "category": "technology",
+      "language": "ja"
+    },
     {
       "title": "Gemini Live: これまでで最大のアップデート",
       "summary": "gemini live hero",
@@ -179,15 +188,6 @@
       "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
       "published_at": "2026-12-01T22:23:50Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
-    },
-    {
-      "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
-      "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-      "published_at": "2026-12-01T22:12:59Z",
       "source": "NVIDIA Newsroom",
       "category": "technology",
       "language": "en"
