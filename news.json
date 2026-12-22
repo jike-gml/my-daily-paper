@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:22:56.060823Z",
+  "generated_at": "2026-12-22T02:38:52.434910Z",
   "category": "technology",
   "sources": [
     {
@@ -12,6 +12,15 @@
     }
   ],
   "items": [
+    {
+      "title": "Gemini Helium を発表",
+      "summary": "ジェミニヘリウムと書かれたヒーロー画像",
+      "url": "https://blog.google/intl/ja-jp/company-news/technology/introducing-gemini-helium/",
+      "published_at": "2026-12-18T16:00:00Z",
+      "source": "Google Japan Blog",
+      "category": "technology",
+      "language": "ja"
+    },
     {
       "title": "AI 時代における子どもと青少年の安全なデジタル活用を支援する 3 つの新たな取り組み",
       "summary": "Helping kids and teens",
@@ -182,15 +191,6 @@
       "source": "Google Japan Blog",
       "category": "technology",
       "language": "ja"
-    },
-    {
-      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-      "published_at": "2026-12-02T01:19:00Z",
-      "source": "NVIDIA Newsroom",
-      "category": "technology",
-      "language": "en"
     }
   ],
   "errors": []
