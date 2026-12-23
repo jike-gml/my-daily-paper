@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:17:55.414257Z",
+  "generated_at": "2026-12-23T09:48:02.542191Z",
   "category": "technology",
   "sources": [
     {
@@ -12,6 +12,15 @@
     }
   ],
   "items": [
+    {
+      "title": "日本のクリエイティブコミュニティとともに、責任あるAIをつくる取り組み",
+      "summary": "A wooden desk with an embossed Google “G” logo and potted green plants in front of a backlit white backdrop reading “The Beyond Series — The Next Canvas.",
+      "url": "https://blog.google/intl/ja-jp/company-news/outreach-initiatives/ai-responsible-2026/",
+      "published_at": "2026-12-23T11:00:00Z",
+      "source": "Google Japan Blog",
+      "category": "technology",
+      "language": "ja"
+    },
     {
       "title": "Gemini Helium を発表",
       "summary": "ジェミニヘリウムと書かれたヒーロー画像",
@@ -182,15 +191,6 @@
       "source": "NVIDIA Newsroom",
       "category": "technology",
       "language": "en"
-    },
-    {
-      "title": "Gemini 4 Live と Gemini 4 Live Translate を発表",
-      "summary": "テキスト読み上げ：Gemini 4 LiveとGemini 4 Live Translateのご紹介",
-      "url": "https://blog.google/intl/ja-jp/company-news/technology/gemini-4-live-gemini-4-live-translate/",
-      "published_at": "2026-12-02T17:00:00Z",
-      "source": "Google Japan Blog",
-      "category": "technology",
-      "language": "ja"
     }
   ],
   "errors": []
